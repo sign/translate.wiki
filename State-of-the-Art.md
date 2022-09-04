@@ -1,0 +1,52 @@
+What's our status? What are we working on? Where are we with development? 
+This document is for us, same as it is for you.
+
+
+# Spoken-to-Signed
+
+
+```
+┌─────────────────────┐
+│Spoken Language Audio│                                        ┌─────────┐
+└─────────┬───────────┘                            ┌──────────►│Human GAN│
+          │                                        │           └─────────┘
+          ▼                                        │
+┌────────────────────┐     ┌───────────┐    ┌──────┴──────┐    ┌───────────────┐
+│Spoken Language Text├────►│SignWriting├───►│Pose Sequence├───►│Skeleton Viewer│
+└─────────┬──────────┘     └───────────┘    └──────┬──────┘    └───────────────┘
+          │                      ▲                 │
+          ▼                      │                 │           ┌─────────┐
+┌───────────────────────┐        │                 └──────────►│3D Avatar│
+│Language Identification├────────┘                             └─────────┘
+└───────────────────────┘
+```
+
+## Interface
+- [x] **Spoken Language Audio → Spoken language text:**
+  - [x] Full support of local speech-to-text (and text-to-speech), in all locally supported languages. ([no Firefox support](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition#browser_compatibility))
+
+- [x] **Spoken Language Text → Language Identification:**
+  - [x] Supports manual user language selection (107 languages)
+  - [x] Automatic identification using Google's [cld3](https://github.com/google/cld3) supporting 107 languages
+  - [ ] Uses the initial browser language, and remembers language pair preference ([#52](https://github.com/sign/translate/issues/52))
+
+- [ ] **Spoken Language Text → SignWriting:**
+  - [x] Server side multilingual machine translation model ([low~ quality](https://github.com/sign/translate/issues/11))
+  - [ ] Client/Server side translation implementation with [Bergamot](https://browser.mt/), no available models ([#46](https://github.com/sign/translate/issues/46), TODO)
+
+- [ ] **SignWriting → Pose Sequence:**
+  - [x] Server side implementation of sign-stitching ([low~ quality](https://github.com/sign/translate/issues/17)), using OpenPose poses, reliant on spoken language text)
+  - [ ] New server side implementation, animating directly from SignWriting(/HamNoSys) sequences (work by Rotem, [#15](https://github.com/sign/translate/issues/15))
+  - [ ] Offline client side inference support for the animation model
+
+- [ ] **Pose Sequence →**
+  - [x] **Skeleton Viewer:** Barebones viewer using our in house [Pose Viewer](https://www.npmjs.com/package/pose-viewer) (Fast, low power, and helpful for debugging)
+  - [ ] **Human GAN:** Using a client side machine learning model to skin the pose like a human. Relying on a (heavy) model to generate low-resolution images (`256x256`), and a (fast) model to upscale the images (`768x768`). (TODO: no on-device native implementation, quality is not great, pretty slow in the browser, no intra-image consistency) **New Idea!** generate independent lower resolution images iteratively, then upscale with context
+  - [ ] **3D Avatar:** Animates a 3D human-looking avatar using machine learning ([#16](https://github.com/sign/translate/issues/16)), including AR support.
+  - [x] **Additional Features:**
+    - [ ] Pose sequences are transformed into videos, saving device power and memory ([#45](https://github.com/sign/translate/issues/45))
+    - [x] Once videos is ready, they support `Copy`, `Download`, and `Share` operations
+
+- [x] **Internationalization:** 
+  - [x] Supports 104 languages, and both `LTR` and `RTL` layouts.
+  - [x] Uses the user's browser/phone language, and different languages via a URL parameter.
