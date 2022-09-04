@@ -1,10 +1,3 @@
-What's our status? What are we working on? Where are we with development? 
-This document is for us, same as it is for you.
-
-
-# Spoken-to-Signed
-
-
 ```
 ┌─────────────────────┐
 │Spoken Language Audio│                                        ┌─────────┐
