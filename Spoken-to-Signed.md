@@ -14,7 +14,6 @@
 └───────────────────────┘
 ```
 
-## Interface
 - [x] **Spoken Language Audio → Spoken language text:**
   - [x] Full support of local speech-to-text (and text-to-speech), in all locally supported languages. ([no Firefox support](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition#browser_compatibility))
 
