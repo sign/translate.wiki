@@ -24,16 +24,16 @@
 
 - [ ] **Spoken Language Text → SignWriting:**
   - [x] Server side multilingual machine translation model ([low~ quality](https://github.com/sign/translate/issues/11))
-  - [ ] Client/Server side translation implementation with [Bergamot](https://browser.mt/), no available models ([#46](https://github.com/sign/translate/issues/46), TODO)
+  - [ ] Client/Server side translation implementation with [Bergamot](https://browser.mt/), no available models ([#46](https://github.com/sign/translate/issues/46), [#57](https://github.com/sign/translate/issues/57))
 
 - [ ] **SignWriting → Pose Sequence:**
   - [x] Server side implementation of sign-stitching ([low~ quality](https://github.com/sign/translate/issues/17)), using OpenPose poses, reliant on spoken language text)
   - [ ] New server side implementation, animating directly from SignWriting(/HamNoSys) sequences (work by Rotem, [#15](https://github.com/sign/translate/issues/15))
-  - [ ] Offline client side inference support for the animation model
+  - [ ] Offline client-side inference support for the animation model
 
 - [ ] **Pose Sequence →**
   - [x] **Skeleton Viewer:** Barebones viewer using our in house [Pose Viewer](https://www.npmjs.com/package/pose-viewer) (Fast, low power, and helpful for debugging)
-  - [ ] **Human GAN:** Using a client side machine learning model to skin the pose like a human. Relying on a (heavy) model to generate low-resolution images (`256x256`), and a (fast) model to upscale the images (`768x768`). (TODO: no on-device native implementation, quality is not great, pretty slow in the browser, no intra-image consistency) **New Idea!** generate independent lower resolution images iteratively, then upscale with context
+  - [ ] **Human GAN:** Using a client side machine learning model to skin the pose like a human. Relying on a (heavy) model to generate low-resolution images (`256x256`), and a (fast) model to upscale the images (`768x768`). ([#25](https://github.com/sign/translate/issues/25), [#58](https://github.com/sign/translate/issues/58)) 
   - [ ] **3D Avatar:** Animates a 3D human-looking avatar using machine learning ([#16](https://github.com/sign/translate/issues/16)), including AR support.
   - [x] **Additional Features:**
     - [ ] Pose sequences are transformed into videos, saving device power and memory ([#45](https://github.com/sign/translate/issues/45))
