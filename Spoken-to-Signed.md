@@ -24,7 +24,8 @@
 
 - [ ] **Spoken Language Text → SignWriting:**
   - [x] Server side multilingual machine translation model ([low~ quality](https://github.com/sign/translate/issues/11))
-  - [ ] Client/Server side translation implementation with [Bergamot](https://browser.mt/), no available models ([#46](https://github.com/sign/translate/issues/46), [#57](https://github.com/sign/translate/issues/57))
+  - [x] Client/Server side translation implementation with [Bergamot](https://browser.mt/) ([#46](https://github.com/sign/translate/issues/46))
+  - [ ] Serve translation models ([#57](https://github.com/sign/translate/issues/57))
 
 - [ ] **SignWriting → Pose Sequence:**
   - [x] Server side implementation of sign-stitching ([low~ quality](https://github.com/sign/translate/issues/17)), using OpenPose poses, reliant on spoken language text)
