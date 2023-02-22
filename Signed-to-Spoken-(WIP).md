@@ -18,7 +18,7 @@ Signed-to-spoken language translation
 - SignWriting hand shape and [orientation](https://github.com/sign/translate/issues/1) estimation
 - SignWriting facial features estimation
 - [Signed Language identification (Detect Language)](https://github.com/sign/translate/issues/21)
-- [Segmentation]() - **TODO CREATE ISSUE**
+- [Segmentation](https://github.com/sign/translate/issues/72)
 - [Tokenization]() - **TODO CREATE ISSUE**
 - [SignWriting to spoken language translation](https://github.com/sign/translate/issues/18)
 - Text-to-speech
