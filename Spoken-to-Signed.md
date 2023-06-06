@@ -1,16 +1,16 @@
 ```
 ┌─────────────────────┐
-│Spoken Language Audio│                                        ┌─────────┐
-└─────────┬───────────┘                            ┌──────────►│Human GAN│
-          │                                        │           └─────────┘
-          ▼                                        │
-┌────────────────────┐     ┌───────────┐    ┌──────┴──────┐    ┌───────────────┐
-│Spoken Language Text├────►│SignWriting├───►│Pose Sequence├───►│Skeleton Viewer│
-└─────────┬──────────┘     └───────────┘    └──────┬──────┘    └───────────────┘
-          │                      ▲                 │
-          ▼                      │                 │           ┌─────────┐
-┌───────────────────────┐        │                 └──────────►│3D Avatar│
-│Language Identification├────────┘                             └─────────┘
+│Spoken Language Audio│                                                              ┌─────────┐
+└─────────┬───────────┘                                                  ┌──────────►│Human GAN│
+          │                                                              │           └─────────┘
+          ▼                                                              │
+┌────────────────────┐     ┌───────────────┐     ┌───────────┐    ┌──────┴──────┐    ┌───────────────┐
+│Spoken Language Text├────►│Normalized Text├────►│SignWriting├───►│Pose Sequence├───►│Skeleton Viewer│
+└─────────┬──────────┘     └───────────────┘     └───────────┘    └──────┬──────┘    └───────────────┘
+          │                        ▲                   ▲                 │
+          ▼                        │                   │                 │           ┌─────────┐
+┌───────────────────────┐          │                   │                 └──────────►│3D Avatar│
+│Language Identification├──────────┘───────────────────┘                             └─────────┘
 └───────────────────────┘
 ```
 
@@ -21,6 +21,10 @@
   - [x] Supports manual user language selection (107 languages)
   - [x] Automatic identification using Google's [cld3](https://github.com/google/cld3) supporting 107 languages
   - [ ] Uses the initial browser language, and remembers language pair preference ([#52](https://github.com/sign/translate/issues/52))
+
+- [ ] **Spoken Language Text → Normalized Text:**
+  - [ ] LLM Server side multilingual text normalization model
+  - [ ] Client/Server side translation model with [Bergamot](https://browser.mt/) 
 
 - [ ] **Spoken Language Text → SignWriting:**
   - [x] Server side multilingual machine translation model ([low~ quality](https://github.com/sign/translate/issues/11))
