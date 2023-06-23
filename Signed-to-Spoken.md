@@ -1,18 +1,13 @@
-Signed-to-spoken language translation
+```mermaid
+flowchart TD
+    A0[Upload Sign Language Video] --> B(Pose Estimation)
+    A1[Camera Sign Language Video] --> B(Pose Estimation)
+    B --> C(Segmentation)
+    C --> D(SignWriting Transcription)
+    D --> E(Spoken Language Text)
+    E --> F(Spoken Language Audio)
+```
 
-```
-┌──────────────────────────┐                                                        ┌────────────────────┐
-│Upload Sign Language Video│                                              ┌────────►│Spoken Language Text│
-└──────────┬───────────────┘                                              │         └──────────┬─────────┘
-           │                                                              │                    │
-           │          ┌───────────────┐       ┌────────────┐       ┌──────┴────┐               │
-           ├─────────►│Pose Estimation├──────►│Segmentation├──────►│SignWriting│               │
-           │          └───────────────┘       └────────────┘       └───────────┘               │
-           │                                                                                   ▼
-┌──────────┴────────────────┐                                                       ┌─────────────────────┐
-│Camera Sign Language Video │                                                       │Spoken Language Audio│
-└───────────────────────────┘                                                       └─────────────────────┘
-```
 
 - Camera / File upload video inputs
 - SignWriting hand shape and [orientation](https://github.com/sign/translate/issues/1) estimation
