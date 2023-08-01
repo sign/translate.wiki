@@ -1,18 +1,17 @@
+```mermaid
+flowchart TD
+    A0[Spoken Language Audio] --> A1(Spoken Language Text)
+    A1[Spoken Language Text] --> B(Language Identification)
+    A1 --> C(Normalized Text)
+    B --> C
+    C --> D(SignWriting)
+    B --> D
+    D --> E(Pose Sequence)
+    E --> F(Human GAN)
+    E --> G(Skeleton Viewer)
+    E --> H(3D Avatar)
 ```
-┌─────────────────────┐
-│Spoken Language Audio│                                                              ┌─────────┐
-└─────────┬───────────┘                                                  ┌──────────►│Human GAN│
-          │                                                              │           └─────────┘
-          ▼                                                              │
-┌────────────────────┐     ┌───────────────┐     ┌───────────┐    ┌──────┴──────┐    ┌───────────────┐
-│Spoken Language Text├────►│Normalized Text├────►│SignWriting├───►│Pose Sequence├───►│Skeleton Viewer│
-└─────────┬──────────┘     └───────────────┘     └───────────┘    └──────┬──────┘    └───────────────┘
-          │                        ▲                   ▲                 │
-          ▼                        │                   │                 │           ┌─────────┐
-┌───────────────────────┐          │                   │                 └──────────►│3D Avatar│
-│Language Identification├──────────┘───────────────────┘                             └─────────┘
-└───────────────────────┘
-```
+
 
 - [x] **Spoken Language Audio → Spoken language text:**
   - [x] Full support of local speech-to-text (and text-to-speech), in all locally supported languages. ([no Firefox support](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition#browser_compatibility))
