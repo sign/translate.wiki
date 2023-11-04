@@ -7,11 +7,11 @@ flowchart TD
     C --> D(SignWriting)
     B --> D
     C -.-> E
-    D --> E(Pose Sequence)
+    D --> E(<a href='https://github.com/sign/translate/issues/95'>Pose Sequence</a>)
     D --> I(<a href='https://github.com/sign/translate/issues/114'>Illustration</a>)
-    E --> F(Human GAN)
+    E --> F(<a href='https://github.com/sign/translate/issues/58'>Human GAN</a>)
     E --> G(Skeleton Viewer)
-    E --> H(3D Avatar)
+    E --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar<a/>)
 
 linkStyle default stroke:green;
 linkStyle 1,4,5,9 stroke:orange;
