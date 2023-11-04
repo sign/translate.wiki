@@ -1,15 +1,21 @@
 ```mermaid
 flowchart TD
     A0[Spoken Language Audio] --> A1(Spoken Language Text)
-    A1[Spoken Language Text] --> B(Language Identification)
+    A1[Spoken Language Text] --> B(<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>)
     A1 --> C(Normalized Text)
     B --> C
     C --> D(SignWriting)
     B --> D
+    C -.-> E
     D --> E(Pose Sequence)
+    D --> I(<a href='https://github.com/sign/translate/issues/114'>Illustration</a>)
     E --> F(Human GAN)
     E --> G(Skeleton Viewer)
     E --> H(3D Avatar)
+
+linkStyle default stroke:green;
+linkStyle 1 stroke:orange;
+linkStyle 7,8,11 stroke:red;
 ```
 
 
@@ -21,9 +27,8 @@ flowchart TD
   - [x] Automatic identification using Google's [cld3](https://github.com/google/cld3) supporting 107 languages
   - [ ] Uses the initial browser language, and remembers language pair preference ([#52](https://github.com/sign/translate/issues/52))
 
-- [ ] **Spoken Language Text → Normalized Text:**
-  - [ ] LLM Server side multilingual text normalization model
-  - [ ] Client/Server side translation model with [Bergamot](https://browser.mt/) 
+- [x] **Spoken Language Text → Normalized Text:**
+  - [x] LLM Server side multilingual text normalization model
 
 - [ ] **Spoken Language Text → SignWriting:**
   - [x] Server side multilingual machine translation model ([low~ quality](https://github.com/sign/translate/issues/11))
