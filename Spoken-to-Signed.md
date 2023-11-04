@@ -2,7 +2,7 @@
 flowchart TD
     A0[Spoken Language Audio] --> A1(Spoken Language Text)
     A1[Spoken Language Text] --> B(<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>)
-    A1 --> C(Normalized Text)
+    A1 --> C(<a href='https://github.com/sign/translate/tree/master/functions/src/text-normalization'>Normalized Text</a>)
     B --> C
     C --> D(SignWriting)
     B --> D
@@ -14,7 +14,7 @@ flowchart TD
     E --> H(3D Avatar)
 
 linkStyle default stroke:green;
-linkStyle 1 stroke:orange;
+linkStyle 1,4,5,9 stroke:orange;
 linkStyle 7,8,11 stroke:red;
 ```
 
