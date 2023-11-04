@@ -45,7 +45,7 @@ linkStyle 7,8,11 stroke:red;
   - [ ] **Human GAN:** Using a client side machine learning model to skin the pose like a human. Relying on a (heavy) model to generate low-resolution images (`256x256`), and a (fast) model to upscale the images (`768x768`). ([#25](https://github.com/sign/translate/issues/25), [#58](https://github.com/sign/translate/issues/58)) 
   - [ ] **3D Avatar:** Animates a 3D human-looking avatar using machine learning ([#16](https://github.com/sign/translate/issues/16)), including AR support.
   - [x] **Additional Features:**
-    - [ ] Pose sequences are transformed into videos, saving device power and memory ([#45](https://github.com/sign/translate/issues/45))
+    - [x] Pose sequences are transformed into videos, saving device power and memory ([#45](https://github.com/sign/translate/issues/45))
     - [x] Once videos is ready, they support `Copy`, `Download`, and `Share` operations
 
 - [x] **Internationalization:** 
