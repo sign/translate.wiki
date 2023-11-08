@@ -12,10 +12,14 @@ flowchart TD
     E --> F(<a href='https://github.com/sign/translate/issues/58'>Human GAN</a>)
     E --> G(Skeleton Viewer)
     E --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar<a/>)
+    F --> J(Video)
+    G --> J
+    H --> J
+    J --> K(Share Translation)
 
 linkStyle default stroke:green;
-linkStyle 1,4,5,9 stroke:orange;
-linkStyle 7,8,11 stroke:red;
+linkStyle 1,4,5,9,13 stroke:orange;
+linkStyle 7,8,11,14 stroke:red;
 ```
 
 
