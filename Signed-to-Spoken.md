@@ -2,10 +2,20 @@
 flowchart TD
     A0[Upload Sign Language Video] --> B(Pose Estimation)
     A1[Camera Sign Language Video] --> B(Pose Estimation)
+    A2[Language Selector]
+    A2 --> E
     B --> C(Segmentation)
     C --> D(SignWriting Transcription)
+    B --> D
     D --> E(Spoken Language Text)
     E --> F(Spoken Language Audio)
+    C --> G(Sign Image)
+    %% C --> H(Glosses)
+    %% A2 --> H
+
+linkStyle 0,1 stroke:orange;
+linkStyle 2,3,4,5,6,8 stroke:red;
+linkStyle 7 stroke:green;
 ```
 
 
