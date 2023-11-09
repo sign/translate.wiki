@@ -4,13 +4,14 @@ flowchart TD
     A1[Spoken Language Text] --> B(<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>)
     A1 --> C(<a href='https://github.com/sign/translate/tree/master/functions/src/text-normalization'>Normalized Text</a>)
     B --> C
-    C --> D(SignWriting)
+    C --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)
     B --> D
-    C -.-> E
+    C -.-> M(<a href='https://github.com/ZurichNLP/spoken-to-signed-translation'>Glosses</a>)
+    M -.-> E
     D --> E(<a href='https://github.com/sign/translate/issues/95'>Pose Sequence</a>)
     D --> I(<a href='https://github.com/sign/translate/issues/114'>Illustration</a>)
     E --> F(<a href='https://github.com/sign/translate/issues/58'>Human GAN</a>)
-    E --> G(Skeleton Viewer)
+    E --> G(<a href='https://github.com/sign-language-processing/pose'>Skeleton Viewer</a>)
     E --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar<a/>)
     F --> J(Video)
     G --> J
@@ -18,8 +19,8 @@ flowchart TD
     J --> K(Share Translation)
 
 linkStyle default stroke:green;
-linkStyle 1,4,5,9,13 stroke:orange;
-linkStyle 7,8,11,14 stroke:red;
+linkStyle 1,4,5,6,7,10,14 stroke:orange;
+linkStyle 8,9,12,15 stroke:red;
 ```
 
 
