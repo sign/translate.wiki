@@ -10,17 +10,17 @@ flowchart TD
     M -.-> E
     D --> E(<a href='https://github.com/sign/translate/issues/95'>Pose Sequence</a>)
     D --> I(<a href='https://github.com/sign/translate/issues/114'>Illustration</a>)
-    E --> F(<a href='https://github.com/sign/translate/issues/58'>Human GAN</a>)
-    E --> G(<a href='https://github.com/sign-language-processing/pose'>Skeleton Viewer</a>)
     E --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar<a/>)
-    F --> J(Video)
-    G --> J
+    E --> G(<a href='https://github.com/sign-language-processing/pose'>Skeleton Viewer</a>)
+    E --> F(<a href='https://github.com/sign/translate/issues/58'>Human GAN</a>)
     H --> J
+    G --> J
+    F --> J(Video)
     J --> K(Share Translation)
 
 linkStyle default stroke:green;
-linkStyle 1,4,5,6,7,10,14 stroke:orange;
-linkStyle 8,9,12,15 stroke:red;
+linkStyle 1,4,5,6,7,12,14 stroke:orange;
+linkStyle 8,9,10,13 stroke:red;
 ```
 
 
