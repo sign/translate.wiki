@@ -19,7 +19,7 @@ flowchart TD
     J --> K(Share Translation)
 
 linkStyle default stroke:green;
-linkStyle 1,4,5,6,7,12 stroke:orange;
+linkStyle 4,5,6,7,12 stroke:orange;
 linkStyle 8,9,10,13 stroke:red;
 ```
 
@@ -30,7 +30,7 @@ linkStyle 8,9,10,13 stroke:red;
 - [x] **Spoken Language Text → Language Identification:**
   - [x] Supports manual user language selection (107 languages)
   - [x] Automatic identification using Google's [cld3](https://github.com/google/cld3) supporting 107 languages [#10](https://github.com/sign/translate/issues/10)
-  - [ ] Automatic identification using Google's MediaPipe Solutions [#116](https://github.com/sign/translate/issues/116)
+  - [x] Automatic identification using Google's MediaPipe Solutions [#116](https://github.com/sign/translate/issues/116)
   - [ ] Uses the initial browser language, and remembers language pair preference ([#52](https://github.com/sign/translate/issues/52))
 
 - [x] **Spoken Language Text → Normalized Text:**
