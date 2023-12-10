@@ -19,7 +19,7 @@ flowchart TD
     J --> K(Share Translation)
 
 linkStyle default stroke:green;
-linkStyle 4,5 stroke:black;
+linkStyle 4,5 stroke:lightgreen;
 linkStyle 6,7,8,13 stroke:orange;
 linkStyle 9,10,11,14 stroke:red;
 ```
