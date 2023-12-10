@@ -4,8 +4,8 @@ flowchart TD
     A1[Spoken Language Text] --> B(<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>)
     A1 --> C(<a href='https://github.com/sign/translate/tree/master/functions/src/text-normalization'>Normalized Text</a>)
     B --> C
-    C --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)
-    B --> D
+    C & B --> P{ }
+    P --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)    
     C -.-> M(<a href='https://github.com/ZurichNLP/spoken-to-signed-translation'>Glosses</a>)
     M -.-> E
     D --> E(<a href='https://github.com/sign/translate/issues/95'>Pose Sequence</a>)
@@ -19,8 +19,9 @@ flowchart TD
     J --> K(Share Translation)
 
 linkStyle default stroke:green;
-linkStyle 4,5,6,7,12 stroke:orange;
-linkStyle 8,9,10,13 stroke:red;
+linkStyle 4,5 stroke:black;
+linkStyle 6,7,8,13 stroke:orange;
+linkStyle 9,10,11,14 stroke:red;
 ```
 
 
