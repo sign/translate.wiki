@@ -17,10 +17,12 @@ flowchart TD
     G --> J
     F --> J(Video)
     J --> K(Share Translation)
+    D --> L(<a href='https://github.com/sign/translate/issues/130'>Description</a>)
+
 
 linkStyle default stroke:green;
 linkStyle 4,5 stroke:lightgreen;
-linkStyle 6,7,8,13 stroke:orange;
+linkStyle 6,7,8,13,18 stroke:orange;
 linkStyle 9,10,11,14 stroke:red;
 ```
 
