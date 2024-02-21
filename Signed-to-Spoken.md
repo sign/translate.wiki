@@ -9,7 +9,7 @@ flowchart TD
     D --> Q
     Q --> E(<a href='https://github.com/sign-language-processing/signbank-plus'>Spoken Language Text</a>)
     E --> F(Spoken Language Audio)
-    E --> G(Share Translation)
+    E --> G(<a href='https://github.com/sign/translate/issues/19'>Share Translation</a>)
     C --> H(Sign Image)
     
     %% C --> H(Glosses)
@@ -17,9 +17,8 @@ flowchart TD
 
 linkStyle 0,1 stroke:orange;
 linkStyle 3,4,5,7 stroke:lightgreen;
-linkStyle 2,6,8,10,11 stroke:red;
-linkStyle 9 stroke:green;
-
+linkStyle 2,6,8,11 stroke:red;
+linkStyle 9,10 stroke:green;
 ```
 
 
