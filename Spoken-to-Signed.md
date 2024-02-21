@@ -6,24 +6,26 @@ flowchart TD
     B --> C
     C & B --> P{ }
     P --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)    
-    C -.-> M(<a href='https://github.com/ZurichNLP/spoken-to-signed-translation'>Glosses</a>)
+    C -.-> M(<a href='https://github.com/ZurichNLP/spoken-to-signed-translation' title='We would like to move away from glosses'>Glosses</a>)
     M -.-> E
-    D --> E(<a href='https://github.com/sign/translate/issues/95'>Pose Sequence</a>)
-    D --> I(<a href='https://github.com/sign/translate/issues/114'>Illustration</a>)
-    E --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar<a/>)
-    E --> G(<a href='https://github.com/sign-language-processing/pose'>Skeleton Viewer</a>)
-    E --> F(<a href='https://github.com/sign/translate/issues/58'>Human GAN</a>)
+    D --> E(<a href='https://github.com/sign-language-processing/signwriting-animation'>Pose Sequence</a>)
+    D --> I(<a href='https://github.com/sign-language-processing/signwriting-illustration'>Illustration</a>)
+    N --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar<a/>)
+    N --> G(<a href='https://github.com/sign-language-processing/pose'>Skeleton Viewer</a>)
+    N --> F(<a href='https://github.com/sign-language-processing/pose-to-video' title='Help wanted!'>Human GAN</a>)
     H --> J
     G --> J
     F --> J(Video)
     J --> K(Share Translation)
-    D --> L(<a href='https://github.com/sign/translate/issues/130'>Description</a>)
+    D --> L(<a href='https://github.com/sign-language-processing/signwriting-description' title='Poor performance. Help wanted!'>Description</a>)
+    E --> N(<a href='https://github.com/sign-language-processing/fluent-pose-synthesis' title='Currently skipped. Help Wanted!'>Fluent Pose Sequence</a>)
 
 
 linkStyle default stroke:green;
 linkStyle 4,5 stroke:lightgreen;
-linkStyle 6,7,8,13,18 stroke:orange;
+linkStyle 6,7,8,13,18,19 stroke:orange;
 linkStyle 9,10,11,14 stroke:red;
+
 ```
 
 
