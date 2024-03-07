@@ -18,14 +18,14 @@ flowchart TD
     F --> J(Video)
     J --> K(Share Translation)
     D --> L(<a href='https://github.com/sign-language-processing/signwriting-description' title='Poor performance. Help wanted!'>Description</a>)
-    E --> N(<a href='https://github.com/sign-language-processing/fluent-pose-synthesis' title='Currently skipped. Help Wanted!'>Fluent Pose Sequence</a>)
+    O --> N(<a href='https://github.com/sign-language-processing/fluent-pose-synthesis' title='Currently skipped. Help Wanted!'>Fluent Pose Sequence</a>)
+    E --> O(<a href='https://github.com/sign-language-processing/pose-anonymization'>Pose Appearance Transfer</a>)
 
 
 linkStyle default stroke:green;
 linkStyle 4,5 stroke:lightgreen;
 linkStyle 6,7,8,13,18,19 stroke:orange;
 linkStyle 9,10,11,14 stroke:red;
-
 ```
 
 
