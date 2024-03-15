@@ -8,7 +8,7 @@ flowchart TD
     D --> E
     E --> F(Spoken Language Audio)
     E --> G(<a href='https://github.com/sign/translate/issues/19'>Share Translation</a>)
-    C --> H(Sign Image)
+    C -.-> H(Sign Image)
     
 
 linkStyle 0,1 stroke:orange;
