@@ -4,8 +4,8 @@ flowchart TD
     A1[Spoken Language Text] --> B(<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>)
     A1 --> C(<a href='https://github.com/sign/translate/tree/master/functions/src/text-normalization'>Normalized Text</a>)
     B --> C
-    C & B --> P{ }
-    P --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)    
+    C & B --> Q[Sentence Splitter]
+    Q & B --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)    
     C -.-> M(<a href='https://github.com/ZurichNLP/spoken-to-signed-translation' title='We would like to move away from glosses'>Glosses</a>)
     M -.-> E
     D --> E(<a href='https://github.com/sign-language-processing/signwriting-animation'>Pose Sequence</a>)
@@ -13,19 +13,16 @@ flowchart TD
     N --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar<a/>)
     N --> G(<a href='https://github.com/sign-language-processing/pose'>Skeleton Viewer</a>)
     N --> F(<a href='https://github.com/sign-language-processing/pose-to-video' title='Help wanted!'>Human GAN</a>)
-    H --> J
-    G --> J
-    F --> J(Video)
+    H & G & F --> J(Video)
     J --> K(Share Translation)
     D --> L(<a href='https://github.com/sign-language-processing/signwriting-description' title='Poor performance. Help wanted!'>Description</a>)
     O --> N(<a href='https://github.com/sign-language-processing/fluent-pose-synthesis' title='Currently skipped. Help Wanted!'>Fluent Pose Sequence</a>)
     E --> O(<a href='https://github.com/sign-language-processing/pose-anonymization'>Pose Appearance Transfer</a>)
 
-
 linkStyle default stroke:green;
-linkStyle 4,5 stroke:lightgreen;
-linkStyle 6,7,8,13,18,19 stroke:orange;
-linkStyle 9,10,11,14 stroke:red;
+linkStyle 3,5,7 stroke:lightgreen;
+linkStyle 4,10,11,12,15 stroke:red;
+linkStyle 6,8,9,14,19,20 stroke:orange;
 ```
 
 
