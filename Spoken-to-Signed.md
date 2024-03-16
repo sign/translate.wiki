@@ -1,7 +1,7 @@
 ```mermaid
 flowchart TD
     A0[Spoken Language Audio] --> A1(Spoken Language Text)
-    A1[Spoken Language Text] --> B(<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>)
+    A1[Spoken Language Text] --> B[<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>]
     A1 --> C(<a href='https://github.com/sign/translate/tree/master/functions/src/text-normalization'>Normalized Text</a>)
     B --> C
     C & B --> Q[Sentence Splitter]
