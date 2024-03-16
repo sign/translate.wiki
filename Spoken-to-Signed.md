@@ -21,7 +21,7 @@ flowchart TD
 
 linkStyle default stroke:green;
 linkStyle 3,5,7 stroke:lightgreen;
-linkStyle 4,10,11,12,15 stroke:red;
+linkStyle 10,11,12,15 stroke:red;
 linkStyle 6,8,9,14,19,20 stroke:orange;
 ```
 
