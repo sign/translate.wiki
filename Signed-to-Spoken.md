@@ -1,7 +1,8 @@
 ```mermaid
 flowchart TD
-    A0[Upload Sign Language Video] --> B(Pose Estimation)
-    A1[Camera Sign Language Video] --> B
+    A0[Upload Sign Language Video] --> A3[Video]
+    A1[Camera Sign Language Video] --> A3
+    A3 --> B(Pose Estimation)
     B --> C(<a href='https://github.com/sign-language-processing/segmentation'>Segmentation</a>)
     C & B --> D(<a href='https://github.com/sign-language-processing/transcription'>SignWriting Transcription</a>)
     A2[Language Selector] --> E(<a href='https://github.com/sign-language-processing/signbank-plus'>Spoken Language Text</a>)
@@ -11,10 +12,11 @@ flowchart TD
     C -.-> H(Sign Image)
     
 
-linkStyle 0,1 stroke:orange;
-linkStyle 3,4,5 stroke:lightgreen;
-linkStyle 2,4,6,9 stroke:red;
-linkStyle 7,8 stroke:green;
+linkStyle 1,2 stroke:orange;
+linkStyle 4,5,6 stroke:lightgreen;
+linkStyle 3,5,7,10 stroke:red;
+linkStyle 0,8,9 stroke:green;
+
 ```
 
 
