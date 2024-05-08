@@ -4,7 +4,7 @@ flowchart TD
     A1[Spoken Language Text] --> B[<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>]
     A1 --> C(<a href='https://github.com/sign/translate/tree/master/functions/src/text-normalization'>Normalized Text</a>)
     B --> C
-    C & B --> Q(Sentence Splitter)
+    C & B --> Q(<a href='https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter'>Sentence Splitter</a>)
     Q & B --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)    
     C -.-> M(<a href='https://github.com/ZurichNLP/spoken-to-signed-translation' title='We would like to move away from glosses'>Glosses</a>)
     M -.-> E
