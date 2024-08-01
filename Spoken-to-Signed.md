@@ -1,7 +1,7 @@
 ```mermaid
 flowchart TD
     A0[Spoken Language Audio] --> A1(Spoken Language Text)
-    A1[Spoken Language Text] --> B[<a href='https://github.com/sign/translate/issues/10'>Language Identification<a/>]
+    A1[Spoken Language Text] --> B[<a href='https://github.com/sign/translate/issues/10'>Language Identification</a>]
     A1 --> C(<a href='https://github.com/sign/translate/tree/master/functions/src/text-normalization'>Normalized Text</a>)
     B --> C
     C & B --> Q(<a href='https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter'>Sentence Splitter</a>)
@@ -10,7 +10,7 @@ flowchart TD
     M -.-> E
     D --> E(<a href='https://github.com/sign-language-processing/signwriting-animation'>Pose Sequence</a>)
     D -.-> I(<a href='https://github.com/sign-language-processing/signwriting-illustration'>Illustration</a>)
-    N --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar<a/>)
+    N --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar</a>)
     N --> G(<a href='https://github.com/sign-language-processing/pose'>Skeleton Viewer</a>)
     N --> F(<a href='https://github.com/sign-language-processing/pose-to-video' title='Help wanted!'>Human GAN</a>)
     H & G & F --> J(Video)
