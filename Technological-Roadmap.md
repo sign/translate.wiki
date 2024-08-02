@@ -106,3 +106,43 @@ Here is the information organized in a table format:
 | Adaptation of Models to Production Environment | Adapting and packaging trained models for production, making adjustments for running on end devices and in the cloud while ensuring efficiency. | Machine Learning Engineer: 50% | Cloud Computing Services ($1000/month) |
 | Building a Platform for Business Customers | Developing a SaaS platform where business customers can register, pay, and use APIs under a subscription model, ensuring high traffic management. | Full Stack Engineer: 20% | Cloud Computing Services ($100/month) |
 | Building an Application for End Users | Further developing a web and mobile application for sign language translation, ensuring it meets user needs and provides a seamless experience. | Full Stack Engineer: 80% | Domain ($40/year), Apple Store ($100/year), Google Store ($25/year), Cloud Services ($100/year) |
+
+```mermaid
+gantt
+    title Year 1 R&D Tasks Timeline by Personnel
+    dateFormat  YYYY-MM
+    axisFormat  %Y-%m
+    section CTO
+    Management of R&D : 2025-01, 2025-12
+    Development and Refinement of Machine Learning Models : 2025-01, 2025-12
+
+    section NLP Res.
+    Development and Refinement of Machine Learning Models : 2025-01, 2025-12
+    section CV Res.
+    Development and Refinement of Machine Learning Models : 2025-01, 2025-12
+    section ML Engineer
+    Adaptation of Models to Production Environment : 2025-01, 2025-12
+    section Full Stack
+    Building a Platform for Business Customers : 2025-01, 2025-12
+    Building an Application for End Users : 2025-01, 2025-12
+    
+    section Technician
+    Studio setup and maintainance : 2025-01, 2025-12
+    section Interpreter
+    Data Collection in Various Sign Languages : 2025-02, 2025-12
+    
+
+    section Linguist
+    Curriculum & Annotation interfaces design :b1, 2025-01, 2025-05
+    Teaching & Data Annotation Quality Assurance :after b1, 2025-003, 2025-12
+    section Annotators
+    Annotator 1 : 2025-03, 2025-12
+    Annotator 2 : 2025-04, 2025-12
+    Annotator 3 : 2025-05, 2025-12
+    Annotator 4 : 2025-06, 2025-12
+    Annotator 5 : 2025-07, 2025-12
+    Annotator 6 : 2025-08, 2025-12
+    Annotator 7 : 2025-09, 2025-12
+    Annotator 8 : 2025-10, 2025-12
+    Annotator 9 : 2025-11, 2025-12
+```
