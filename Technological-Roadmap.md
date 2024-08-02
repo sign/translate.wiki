@@ -23,10 +23,6 @@ The preliminary knowledge was created at Bar-Ilan University as part of academic
 
 # Development Roadmap
 
-Guiding principles: at sign.mt, our code is open sourced.
-Our IP, and where we aim to end up, is the collection of vast amounts of annotated data using SignWriting.
-
-
 ## Current State
 
 After doing much research in the field, we currently are at this state of the technology as implemented in this application.
@@ -97,3 +93,16 @@ linkStyle 8,9,14,19,20 stroke:orange;
 
 After focusing mainly on the natural language processing development of the system, the main challenge at the moment is the computer vision side (as in, [video to SignWriting transcription](https://github.com/sign-language-processing/signwriting-transcription), and [SignWriting to video animation](https://github.com/sign-language-processing/signwriting-animation)). That's where the next stages of developments should focus, but they are hindered by the lack of transcribed SignWriting data.
 
+## Initial Development
+
+Here is the information organized in a table format:
+
+| Task Name                                                              | Description                                                                                                                                       | Personnel                                                                                       | Equipment                                               |
+|-----------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| Management of R&D | Overseeing and managing the R&D activities | CTO: 50% | None |
+| Data Annotation and Refinement | Using a unique annotation system to create a large volume of annotated data, employing a linguist to train and oversee annotators, focusing on system needs. | Chief Tagger Linguist: 100%, Annotators hired/sourced after teaching program exists | None |
+| Data Collection in Various Sign Languages | Setting up a studio to film high-quality translations into various sign languages and creating a comprehensive proprietary dataset. | Sign Language Interpreter: Ongoing, Recording Technician: 40% | Green Screen ($100), Computer Equipment ($6000), Video Cameras (3 cameras at $2000 each) |
+| Development and Refinement of Machine Learning Models | Improving existing models by expanding layers, deepening the models, making architectural improvements, and retraining on a larger dataset. | NLP Researcher (CTO): 50%, Computer Vision Researcher: 50% | Cloud Computing Services (2 A100 processors, $5500 per month) |
+| Adaptation of Models to Production Environment | Adapting and packaging trained models for production, making adjustments for running on end devices and in the cloud while ensuring efficiency. | Machine Learning Engineer: 50% | Cloud Computing Services ($1000/month) |
+| Building a Platform for Business Customers | Developing a SaaS platform where business customers can register, pay, and use APIs under a subscription model, ensuring high traffic management. | Full Stack Engineer: 20% | Cloud Computing Services ($100/month) |
+| Building an Application for End Users | Further developing a web and mobile application for sign language translation, ensuring it meets user needs and provides a seamless experience. | Full Stack Engineer: 80% | Domain ($40/year), Apple Store ($100/year), Google Store ($25/year), Cloud Services ($100/year) |
