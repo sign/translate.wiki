@@ -2,11 +2,22 @@ This is an experimental document to demonstrate one possible path to the full de
 
 ### The Need
 
-Deaf individuals face significant challenges in accessing essential services such as healthcare, legal support, or simple daily activities like watching TV or dining out. The root of these challenges often lies in the lack of appropriate communication channels. While writing can help, it is not always practical. Service providers often lack familiarity with sign language, leading to miscommunication, frustration, and distress for the deaf individuals. On some TV channels, an interpreter appears in the corner of the screen for certain programs, allowing deaf individuals to enjoy the broadcast. However, this solution is relatively expensive, so its use is limited and often lacking in most programs.
+Deaf individuals face significant challenges in accessing essential services such as healthcare, legal support, or simple daily activities like watching TV or dining out. These challenges often stem from the lack of appropriate communication channels. While writing can help, it is not always practical. Service providers often lack familiarity with sign language, leading to miscommunication, frustration, and distress for deaf individuals. Some TV channels provide an interpreter for certain programs, allowing deaf individuals to enjoy the broadcast. However, this solution is relatively expensive and therefore limited in use.
 
 ### The Product
 
-The product is a real-time translation platform from sign language to spoken language and vice versa, operating similarly to real-time language translators that allow conversation between two people speaking different languages. This will enable deaf individuals to communicate with hearing individuals conveniently for both parties. The product will work under daily conditions, facilitating the inclusion of deaf individuals in the general population, overcoming communication difficulties, and integrating into the social environment.
+The product is a real-time translation platform from sign language to spoken language and vice versa, operating similarly to real-time language translators that facilitate conversations between two people speaking different languages. This will enable deaf individuals to communicate conveniently with hearing individuals. The product will work under daily conditions, promoting the inclusion of deaf individuals in the general population, overcoming communication difficulties, and integrating them into the social environment.
+
+### Technological Innovation
+
+The company leverages a sign language writing system (SignWriting) integrated into translation processes. The software, developed by Amit Moryossef during his doctoral work, includes translation from spoken language text to sign language text and vice versa, animation of written sign language using an avatar, and transcription of video to written sign language. The sign.mt website demonstrates this technology as an open-source project, handling several major spoken and sign languages.
+
+Challenges such as reducing translation duration and ensuring accurate real-time operation are tackled by expanding the database and refining machine learning models. The company's approach, built on a robust academic foundation and extensive proprietary data, provides a competitive edge, making it difficult for new entrants to match its capabilities.
+
+
+### Intellectual Property
+
+The preliminary knowledge was created at Bar-Ilan University as part of academic research by Amit Moryossef and his research partners, with results available in open source and academic articles. The company's IP lies in its proprietary database and trained models. While most of the code and ideas are open source (on GitHub under the MIT license), the data collected and the models trained on this data are exclusively controlled by the company. This unique dataset will significantly enhance the translation models, forming the core of the company's competitive advantage.
 
 
 
