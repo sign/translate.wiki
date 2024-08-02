@@ -95,13 +95,13 @@ After focusing mainly on the natural language processing development of the syst
 
 ## Initial Development
 
-Here is the information organized in a table format:
+The explicit goals for the initial development are the improvement of translation and transcription models using a large scale data transcription effort. 
 
 | Task Name                                                              | Description                                                                                                                                       | Personnel                                                                                       | Equipment                                               |
 |-----------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|---------------------------------------------------------|
 | Management of R&D | Overseeing and managing the R&D activities | CTO: 50% | None |
 | Data Annotation and Refinement | Using a unique annotation system to create a large volume of annotated data, employing a linguist to train and oversee annotators, focusing on system needs. | Chief Tagger Linguist: 100%, Annotators hired/sourced after teaching program exists | None |
-| Data Collection in Various Sign Languages | Setting up a studio to film high-quality translations into various sign languages and creating a comprehensive proprietary dataset. | Sign Language Interpreter: Ongoing, Recording Technician: 40% | Green Screen ($100), Computer Equipment ($6000), Video Cameras (3 cameras at $2000 each) |
+| Data Collection in Various Sign Languages | Setting up a studio to film high-quality translations into various sign languages and creating a comprehensive proprietary dataset. | Sign Language Interpreter: 100%, Recording Technician: 40% | Green Screen ($100), Computer Equipment ($6000), Video Cameras (3 cameras at $2000 each) |
 | Development and Refinement of Machine Learning Models | Improving existing models by expanding layers, deepening the models, making architectural improvements, and retraining on a larger dataset. | NLP Researcher (CTO): 50%, Computer Vision Researcher: 50% | Cloud Computing Services (2 A100 processors, $5500 per month) |
 | Adaptation of Models to Production Environment | Adapting and packaging trained models for production, making adjustments for running on end devices and in the cloud while ensuring efficiency. | Machine Learning Engineer: 50% | Cloud Computing Services ($1000/month) |
 | Building a Platform for Business Customers | Developing a SaaS platform where business customers can register, pay, and use APIs under a subscription model, ensuring high traffic management. | Full Stack Engineer: 20% | Cloud Computing Services ($100/month) |
@@ -134,7 +134,7 @@ gantt
 
     section Linguist
     Curriculum & Annotation interfaces design :b1, 2025-01, 2025-05
-    Teaching & Data Annotation Quality Assurance :after b1, 2025-003, 2025-12
+    Teaching & Data Annotation Quality Assurance :after b1, 2025-03, 2025-12
     section Annotators
     Annotator 1 : 2025-03, 2025-12
     Annotator 2 : 2025-04, 2025-12
@@ -146,3 +146,77 @@ gantt
     Annotator 8 : 2025-10, 2025-12
     Annotator 9 : 2025-11, 2025-12
 ```
+
+Using the annotated data, which we expect to now be around 100,000 transcribed signs, with a high quality set of 10,000, we will be able to transcribe signs from arbitrary videos, including those published as sign language datasets (around 7000 hours, published by Google). We will also be able to animate arbitrary SignWriting, and using the "silver" transcribed data, translate up to 25 signed languages in an open domain in an authentic way.
+
+We can finally transcribe arbitrary videos, and translate sign language videos in up to 25 languages, and no longer take the path through "Glosses", and can now translate directly to SignWriting, and animate it.
+
+<table>
+<thead><tr><td>Signed to Spoken</td><td>Spoken to Signed</td></tr></thead>
+<tr>
+<td>
+
+```mermaid
+flowchart TD
+    A0[Upload Sign Language Video] --> A3[Video]
+    A1[Camera Sign Language Video] --> A3
+    A3 --> B(Pose Estimation)
+    B --> C(<a href='https://github.com/sign-language-processing/segmentation'>Segmentation</a>)
+    C & B --> D(<a href='https://github.com/sign-language-processing/transcription'>SignWriting Transcription</a>)
+    A2[Language Selector] --> E(<a href='https://github.com/sign-language-processing/signbank-plus'>Spoken Language Text</a>)
+    D --> E
+    E --> F(Spoken Language Audio)
+    E --> G(<a href='https://github.com/sign/translate/issues/19'>Share Translation</a>)
+    C -.-> H(Sign Image)
+    
+
+linkStyle 1,2 stroke:orange;
+linkStyle 4,5,6 stroke:lightgreen;
+linkStyle 10 stroke:red;
+linkStyle 0,3,5,7,8,9 stroke:green;
+```
+
+</td>
+<td>
+
+```mermaid
+flowchart TD
+    A0[Spoken Language Audio] --> A1(Spoken Language Text)
+    A1[Spoken Language Text] --> B[<a href='https://github.com/sign/translate/issues/10'>Language Identification</a>]
+    A1 --> C(<a href='https://github.com/sign/translate/tree/master/functions/src/text-normalization'>Normalized Text</a>)
+    B --> C
+    C & B --> Q(<a href='https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter'>Sentence Splitter</a>)
+    Q & B --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)    
+    D --> E(<a href='https://github.com/sign-language-processing/signwriting-animation'>Pose Sequence</a>)
+    D -.-> I(<a href='https://github.com/sign-language-processing/signwriting-illustration'>Illustration</a>)
+    N --> H(<a href='https://github.com/sign/translate/issues/68'>3D Avatar</a>)
+    N --> G(<a href='https://github.com/sign-language-processing/pose'>Skeleton Viewer</a>)
+    N --> F(<a href='https://github.com/sign-language-processing/pose-to-video' title='Help wanted!'>Human GAN</a>)
+    H & G & F --> J(Video)
+    J --> K(Share Translation)
+    D -.-> L(<a href='https://github.com/sign-language-processing/signwriting-description' title='Poor performance. Help wanted!'>Description</a>)
+    O --> N(<a href='https://github.com/sign-language-processing/fluent-pose-synthesis' title='Currently skipped. Help Wanted!'>Fluent Pose Sequence</a>)
+    E --> O(<a href='https://github.com/sign-language-processing/pose-anonymization'>Pose Appearance Transfer</a>)
+
+linkStyle default stroke:green;
+linkStyle 3,5,7 stroke:lightgreen;
+linkStyle 9,10,13 stroke:red;
+linkStyle 12,17,18 stroke:orange;
+```
+
+</td>
+</tr>
+</table>
+
+## Further Development
+
+Next development steps would focus on getting away from the "single sign" level, and work directly on sentences, both in transcription and animation. This goes hand in hand with more data annotation, and synthetic data creation.
+
+Also, here we would focus on tight integration and appearance of our components, meaning that we would focus on generating a better looking human, and possibly partner with transcription services/text-to-speech for the integration with spoken languages.
+
+## Final Stages
+
+TODO
+- No segmentation
+- No poses
+
