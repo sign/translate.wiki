@@ -216,7 +216,51 @@ Also, here we would focus on tight integration and appearance of our components,
 
 ## Final Stages
 
-TODO
-- No segmentation
-- No poses
+In the final stages of our technological roadmap, we would like to be able to remove our dependence on two key technologies: Sentence segmentation and pose estimation. Either might prove difficult, but to get a glimpse of how it can be done:
 
+For signed to spoken translation, we would like to have a real-time, infinite context, video to SignWriting transcription tool model, that can transcribe various appearances, and scenes. Working on videos directly removes the dependency on pose estimation, and reduces the possible error given from that step. Using the entire context possibly allows the model to transcribe better, given that it has the context of what is being transcribed. Repeated signs are often performed less accurately, and using context can help resolve confusion.
+
+For spoken to signed translation, we would like to use a language model backbone by default, with large context sizes. That means we will no longer need the text normalization step, or sentence segmentation. This will allow more accurate translation over longer texts (paragraph and beyond). Furthermore, we would like to generate full length videos based on an appearance and a SignWriting string, without generating individual single signs or sentences. This will allow the model to learn how to morph the signs, as well as remove the need for pose estimation and possibly reduce generation errors. We would be able to use future large text-to-video models that are surely coming in the near future as our backbones, and control them with the SignWriting text.
+We would possibly be able to use the audio signal as well, to match the prosody and tone of the spoken text.
+
+
+<table>
+<thead><tr><td>Signed to Spoken</td><td>Spoken to Signed</td></tr></thead>
+<tr>
+<td>
+
+```mermaid
+flowchart TD
+    A0[Upload Sign Language Video] --> A3[Video]
+    A1[Camera Sign Language Video] --> A3
+    A3 --> D(<a href='https://github.com/sign-language-processing/transcription'>SignWriting Transcription</a>)
+    A2[Language Selector] --> E(<a href='https://github.com/sign-language-processing/signbank-plus'>Spoken Language Text</a>)
+    D --> E
+    E --> F(Spoken Language Audio)
+    E --> G(<a href='https://github.com/sign/translate/issues/19'>Share Translation</a>)
+    A3 --> F
+
+linkStyle default stroke:green;
+linkStyle 7 stroke:lightgreen;
+```
+
+</td>
+<td>
+
+```mermaid
+flowchart TD
+    A0[Spoken Language Audio] --> A1(Spoken Language Text)
+    A1[Spoken Language Text] --> B[<a href='https://github.com/sign/translate/issues/10'>Language Identification</a>]
+    A0 & A1 & B --> D(<a href='https://github.com/sign-language-processing/signbank-plus'>SignWriting</a>)    
+    D -.-> I(<a href='https://github.com/sign-language-processing/signwriting-illustration'>Illustration</a>)
+    J --> K(Share Translation)
+    D -.-> L(<a href='https://github.com/sign-language-processing/signwriting-description' title='Poor performance. Help wanted!'>Description</a>)
+        D --> J(Video)
+
+linkStyle default stroke:green;
+linkStyle 2,4 stroke:lightgreen;
+```
+
+</td>
+</tr>
+</table>
